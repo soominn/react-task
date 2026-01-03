@@ -1,0 +1,294 @@
+.memo-container {
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.memo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.memo-header h2 {
+  font-size: 24px;
+  color: #000;
+  line-height: 1.6;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.add-memo-button {
+  padding: 8px 16px;
+  background: #c0c0c0;
+  color: #000;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset;
+  font-size: 17px;
+  cursor: pointer;
+  transition: none;
+  font-family: 'RoundedFixedsys', monospace;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.add-memo-button:active {
+  box-shadow: -2px -2px 0 #808080 inset, 2px 2px 0 #ffffff inset;
+}
+
+.add-memo-button:hover {
+  background: #d4d0c8;
+}
+
+.memo-form {
+  background: #c0c0c0;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #808080;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset;
+}
+
+.memo-input-title {
+  width: 100%;
+  padding: 8px;
+  font-size: 18px;
+  border: 2px solid #000;
+  margin-bottom: 10px;
+  outline: none;
+  background: #fff;
+  color: #000;
+  font-family: 'RoundedFixedsys', monospace;
+  box-shadow: -1px -1px 0 #808080 inset, 1px 1px 0 #ffffff inset;
+}
+
+.memo-input-title:focus {
+  box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #ffffff inset;
+}
+
+.memo-textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 18px;
+  border: 2px solid #000;
+  resize: vertical;
+  font-family: 'RoundedFixedsys', monospace;
+  margin-bottom: 10px;
+  outline: none;
+  background: #fff;
+  color: #000;
+  line-height: 1.6;
+  box-shadow: -1px -1px 0 #808080 inset, 1px 1px 0 #ffffff inset;
+}
+
+.memo-textarea:focus {
+  box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #ffffff inset;
+}
+
+.save-button {
+  padding: 8px 20px;
+  background: #c0c0c0;
+  color: #000;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset;
+  font-size: 17px;
+  cursor: pointer;
+  transition: none;
+  font-family: 'RoundedFixedsys', monospace;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.save-button:active {
+  box-shadow: -2px -2px 0 #808080 inset, 2px 2px 0 #ffffff inset;
+}
+
+.save-button:hover {
+  background: #d4d0c8;
+}
+
+.cancel-button {
+  padding: 8px 20px;
+  background: #c0c0c0;
+  color: #000;
+  border: 2px solid #000;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset;
+  font-size: 17px;
+  cursor: pointer;
+  transition: none;
+  font-family: 'RoundedFixedsys', monospace;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.cancel-button:active {
+  box-shadow: -2px -2px 0 #808080 inset, 2px 2px 0 #ffffff inset;
+}
+
+.cancel-button:hover {
+  background: #d4d0c8;
+}
+
+.memo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #000;
+  border: 2px dashed #808080;
+  background: #ffffff;
+}
+
+.empty-state p:first-child {
+  font-size: 28px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.empty-hint {
+  font-size: 17px;
+  color: #000;
+  line-height: 1.6;
+}
+
+.memo-item {
+  background: #ffffff;
+  border: 2px solid #808080;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset;
+  padding: 15px;
+  transition: none;
+}
+
+.memo-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.memo-title {
+  font-size: 20px;
+  color: #000;
+  margin: 0;
+  flex: 1;
+  word-break: break-word;
+  line-height: 1.6;
+  text-transform: uppercase;
+  font-weight: normal;
+}
+
+.memo-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.action-button {
+  padding: 6px 12px;
+  border: 2px solid #000;
+  box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #ffffff inset;
+  font-size: 16px;
+  cursor: pointer;
+  transition: none;
+  white-space: nowrap;
+  font-family: 'RoundedFixedsys', monospace;
+  text-transform: uppercase;
+  background: #c0c0c0;
+  color: #000;
+  font-weight: normal;
+}
+
+.action-button:active {
+  box-shadow: -1px -1px 0 #808080 inset, 1px 1px 0 #ffffff inset;
+}
+
+.edit-button {
+  background: #ffd700;
+}
+
+.edit-button:hover {
+  background: #ffed4e;
+}
+
+.delete-button {
+  background: #ffb6c1;
+}
+
+.delete-button:hover {
+  background: #ffc0cb;
+}
+
+.memo-content {
+  font-size: 18px;
+  color: #000;
+  line-height: 1.8;
+  margin-bottom: 10px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.memo-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 10px;
+  border-top: 1px solid #c0c0c0;
+}
+
+.memo-date {
+  font-size: 16px;
+  color: #808080;
+  line-height: 1.6;
+}
+
+.memo-edit-form {
+  width: 100%;
+}
+
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .memo-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .add-memo-button {
+    width: 100%;
+  }
+
+  .memo-item-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .memo-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .edit-buttons {
+    flex-direction: column;
+  }
+
+  .save-button,
+  .cancel-button {
+    width: 100%;
+  }
+
+  .memo-header h2 {
+    font-size: 20px;
+  }
+}

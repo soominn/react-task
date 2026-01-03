@@ -1,0 +1,146 @@
+.app {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  background: #d4d0c8;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  background: #c0c0c0;
+  border: 3px solid #000080;
+  box-shadow: 2px 2px 0 #808080 inset, -2px -2px 0 #ffffff inset, 4px 4px 8px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.app-header {
+  background: #000080;
+  color: #fff;
+  padding: 8px 12px;
+  border-bottom: 2px solid #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.app-header::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.3), transparent);
+}
+
+.app-header h1 {
+  font-size: 28px;
+  line-height: 1.4;
+  margin: 0;
+  font-weight: normal;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.5);
+}
+
+.window-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.window-control {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #000;
+  background: #c0c0c0;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 1px 1px 0 #808080 inset, -1px -1px 0 #ffffff inset;
+}
+
+.window-control.close {
+  background: #c0c0c0;
+}
+
+.window-control.close::before {
+  content: '×';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 16px;
+  line-height: 1;
+  color: #000;
+}
+
+.window-control:hover {
+  background: #d4d0c8;
+}
+
+.tab-navigation {
+  display: flex;
+  background: #c0c0c0;
+  border-bottom: 2px solid #808080;
+}
+
+.tab-button {
+  flex: 1;
+  padding: 10px 15px;
+  border: none;
+  border-right: 1px solid #808080;
+  background: #c0c0c0;
+  font-size: 18px;
+  cursor: pointer;
+  color: #000;
+  font-family: 'RoundedFixedsys', monospace;
+  text-transform: uppercase;
+  transition: none;
+  position: relative;
+  box-shadow: 1px 0 0 #ffffff inset;
+}
+
+.tab-button:last-child {
+  border-right: none;
+}
+
+.tab-button:hover {
+  background: #d4d0c8;
+}
+
+.tab-button.active {
+  background: #c0c0c0;
+  box-shadow: 1px 0 0 #ffffff inset, 0 -2px 0 #000080 inset;
+  font-weight: bold;
+}
+
+.app-content {
+  padding: 20px;
+  min-height: 400px;
+  background: #ffffff;
+  position: relative;
+  border-top: 2px solid #ffffff;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 10px;
+  }
+
+  .app-header h1 {
+    font-size: 22px;
+  }
+
+  .app-content {
+    padding: 15px;
+  }
+
+  .tab-button {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+}
